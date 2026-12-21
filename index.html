@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenClaw Gmail MCP</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: auto;
+      max-width: 45rem;
+      padding: 0 6vw;
+      background: #fcfbf8;
+      color: #424546;
+      font: 1rem/1.65 system-ui, sans-serif;
+    }
+    @media (min-width: 700px) { body { padding: 0 2rem; } }
+    header, footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: .8rem;
+      padding: 1.5rem 0;
+      font-size: .875rem;
+    }
+    header { border-bottom: 1px solid #deddd7; }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: .65rem;
+      font-weight: 650;
+      color: #202728;
+      text-decoration: none;
+    }
+    svg { background: #ad3d30; border-radius: 10px; }
+    main { padding: clamp(2.5rem, 8vw, 5rem) 0; }
+    h1 {
+      color: #202728;
+      font: 500 clamp(2.2rem, 6vw, 3.6rem)/1.1 Georgia, serif;
+      letter-spacing: -.04em;
+      margin: 0 0 1.25rem;
+      text-wrap: balance;
+    }
+    h2 { color: #202728; font-size: 1.1rem; margin: 1.7rem 0 .25rem; }
+    p { margin: 0; }
+    .intro { font-size: 1.125rem; }
+    a { color: #9b3428; text-underline-offset: .2em; overflow-wrap: anywhere; }
+    a:hover { text-decoration-thickness: 2px; }
+    footer { border-top: 1px solid #deddd7; color: #606565; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">
+      <svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="white" stroke-width="1.7">
+        <rect x="8" y="11" width="20" height="14" rx="2.5"/>
+        <path d="m9 12 9 7 9-7"/>
+      </svg>
+      OpenClaw Gmail MCP
+    </a>
+    <a href="privacy.html">Privacy policy</a>
+  </header>
+  <main>
+    <h1>OpenClaw Gmail MCP</h1>
+    <p class="intro">This personal desktop app connects the owner’s own Gmail account to their local OpenClaw assistant through the Gmail API and Model Context Protocol (MCP).</p>
+    <h2>What it does</h2>
+    <p>At the owner’s request, the assistant can find messages, organize mail with labels and filters, prepare drafts, and set follow-up reminders.</p>
+    <h2>Who can use it</h2>
+    <p>The app runs locally for one person, the account owner. It uses Google OAuth for access and keeps credentials and retrieved data on the owner’s device.</p>
+  </main>
+  <footer>
+    <span>Contact <a href="mailto:usacc001x@gmail.com">usacc001x@gmail.com</a></span>
+    <span>Last updated <time datetime="2026-12-21">December 21, 2026</time></span>
+  </footer>
+</body>
+</html>
